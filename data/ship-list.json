@@ -3882,6 +3882,12 @@
     "rarity": "Elite"
   },
   {
+    "id": "70213",
+    "name": "Molotov",
+    "hullType": "Light Cruiser",
+    "rarity": "Super Rare"
+  },
+  {
     "id": "70301",
     "name": "Tallinn",
     "hullType": "Heavy Cruiser",
@@ -3946,6 +3952,18 @@
     "name": "Kazan",
     "hullType": "Battleship",
     "rarity": "Super Rare"
+  },
+  {
+    "id": "70510",
+    "name": "Sinop",
+    "hullType": "Battleship",
+    "rarity": "Super Rare"
+  },
+  {
+    "id": "70511",
+    "name": "Imperatritsa Mariya",
+    "hullType": "Battleship",
+    "rarity": "Elite"
   },
   {
     "id": "70701",
@@ -4532,6 +4550,12 @@
   {
     "id": "970113",
     "name": "Soobrazitelny META",
+    "hullType": "Destroyer",
+    "rarity": "Elite"
+  },
+  {
+    "id": "970114",
+    "name": "Kersaint META",
     "hullType": "Destroyer",
     "rarity": "Elite"
   },

@@ -45600,6 +45600,23 @@
           "obtainedFrom": "Limited (Event)",
           "enClient": "Yes"
         }
+      },
+      {
+        "name": "Trial of Refreshing Blessings",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/keliaopeitela_3_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/keliaopeitela_3_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/keliaopeitela_3.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/keliaopeitela_3_rw.webp",
+          "uncensored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/keliaopeitela_3_n.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/keliaopeitela_3_n_rw.webp",
+          "background": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/keliaopeitela_3_bj.webp"
+        },
+        "info": {
+          "cost": 1030,
+          "obtainedFrom": "Limited (Event)",
+          "enClient": "Yes"
+        }
       }
     ]
   },
@@ -106593,6 +106610,21 @@
           "obtainedFrom": "Skin Shop",
           "enClient": "Yes"
         }
+      },
+      {
+        "name": "Little Imp's Premium Parfait",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/u556_4_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/u556_4_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/u556_4.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/u556_4_rw.webp",
+          "uncensored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/u556_4_n.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/u556_4_n_rw.webp"
+        },
+        "info": {
+          "obtainedFrom": "Special",
+          "enClient": "Yes"
+        }
       }
     ]
   },
@@ -128085,6 +128117,190 @@
       }
     ]
   },
+  "70213": {
+    "id": "70213",
+    "names": {
+      "en": "Molotov",
+      "jp": "モロトフ",
+      "cn": "莫洛托夫",
+      "code": "SN Molotov"
+    },
+    "rarity": "Super Rare",
+    "stars": {
+      "stars": "★★★★★★",
+      "value": 6
+    },
+    "thumbnail": "https://raw.githubusercontent.com/iujab/azurlane-images/main/thumbnails/moluotuofu.png",
+    "wikiUrl": "https://azurlane.koumakan.jp/wiki/Molotov",
+    "class": "Kirov Class",
+    "hullType": "Light Cruiser",
+    "nationality": "Northern Parliament",
+    "stats": {
+      "level100": {
+        "health": 3941,
+        "firepower": 160,
+        "torpedo": 225,
+        "evasion": 110,
+        "antiwar": 349,
+        "aviation": 0,
+        "reload": 167,
+        "speed": 36.7,
+        "luck": 60,
+        "accuracy": 133
+      },
+      "level120": {
+        "health": 4345,
+        "firepower": 169,
+        "torpedo": 238,
+        "evasion": 125,
+        "antiwar": 381,
+        "aviation": 0,
+        "reload": 176,
+        "speed": 36.7,
+        "luck": 60,
+        "accuracy": 148
+      }
+    },
+    "enhanceValue": {
+      "firepower": 33,
+      "torpedo": 46,
+      "aviation": 0,
+      "reload": 51
+    },
+    "slots": [
+      {
+        "type": "Artillery (Light Cruiser)",
+        "minEfficiency": 1.2,
+        "maxEfficiency": 1.5
+      },
+      {
+        "type": "Torpedo",
+        "minEfficiency": 1.35,
+        "maxEfficiency": 1.35
+      },
+      {
+        "type": "Anti-Air Gun",
+        "minEfficiency": 1.1,
+        "maxEfficiency": 1.1
+      }
+    ],
+    "skills": [
+      {
+        "color": "red",
+        "names": {
+          "en": "Banner-Burner's Bullet"
+        },
+        "description": "Sets the targeting range and firing range of this ship's equipped Main Guns to 80 and increases this ship's DMG against Heavy armor by 20.0%. During battle, every time this ship fires her Main Guns 5 times: fires an additional Lv.10 special shell (DMG is based on the skill's level); every 2 times this special shell is fired: fires an additional Lv.10 special barrage (DMG is based on the skill's level) that inflicts a special Burn on all enemies hit, dealing 160 DMG per second for 8s. When this special barrage is fired: removes any normal Burn effects on this ship."
+      },
+      {
+        "color": "blue",
+        "names": {
+          "en": "Praxis of Mutual Aid"
+        },
+        "description": "If there are other Northern Parliament ships in the fleet: reduces all Northern Parliament ships' Burn DMG taken by 15.0%. Every 5s during battle, or whenever this ship fires her AA guns: increases this ship's AA by 6.0% until the end of combat (stacks up to 3 times); when this effect reaches 3 stacks: reduces this ship's DMG taken by 10.0% until the end of battle, and restores 5.0% of the Vanguard fleet's Max HP."
+      },
+      {
+        "color": "red",
+        "names": {
+          "en": "All Out Assault II"
+        },
+        "description": "Activates All Out Assault II: Molotov once every 8 times the Main Guns are fired."
+      }
+    ],
+    "limitBreaks": [
+      [
+        "Unlock All Out Assault",
+        "Main gun efficiency +5%"
+      ],
+      [
+        "Torpedo base +1",
+        "Torpedo preload +1",
+        "Main gun efficiency +10%"
+      ],
+      [
+        "Improve All Out Assault",
+        "Main gun efficiency +15%"
+      ]
+    ],
+    "construction": {
+      "availableIn": {
+        "light": false,
+        "heavy": false,
+        "aviation": false,
+        "limited": true,
+        "exchange": false
+      }
+    },
+    "scrapValue": {
+      "coin": 1700,
+      "oil": 0,
+      "medal": 10
+    },
+    "fleetTech": {
+      "techPoints": {
+        "collection": 20,
+        "maxLimitBreak": 42,
+        "maxLevel": 32,
+        "total": 94
+      },
+      "statsBonus": {
+        "collection": {
+          "stat": "health",
+          "bonus": 1,
+          "applicable": [
+            "Light Cruiser"
+          ]
+        },
+        "maxLevel": {
+          "stat": "firepower",
+          "bonus": 2,
+          "applicable": [
+            "Light Cruiser"
+          ]
+        }
+      }
+    },
+    "obtainedFrom": {
+      "obtainedFrom": "Event: The Transfer Student of Veritas Academy"
+    },
+    "retrofit": false,
+    "misc": {
+      "voice": {
+        "name": "Yurina Kikuchi"
+      }
+    },
+    "skins": [
+      {
+        "name": "Molotov",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/moluotuofu_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/moluotuofu_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/moluotuofu.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/moluotuofu_rw.webp"
+        },
+        "info": {
+          "obtainedFrom": "Default",
+          "enClient": "Yes"
+        }
+      },
+      {
+        "name": "A Vacation Worth Every Last Point",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/moluotuofu_2_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/moluotuofu_2_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/moluotuofu_2.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/moluotuofu_2_rw.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/moluotuofu_2_n_rw.webp"
+        },
+        "info": {
+          "cost": 1260,
+          "obtainedFrom": "Limited (Event)",
+          "live2dModel": true,
+          "enClient": "Yes"
+        }
+      }
+    ]
+  },
   "70301": {
     "id": "70301",
     "names": {
@@ -130216,6 +130432,368 @@
         },
         "info": {
           "cost": 980,
+          "obtainedFrom": "Limited (Event)",
+          "enClient": "Yes"
+        }
+      }
+    ]
+  },
+  "70510": {
+    "id": "70510",
+    "names": {
+      "en": "Sinop",
+      "jp": "シノープ",
+      "cn": "锡诺普",
+      "code": "SN Sinop"
+    },
+    "rarity": "Super Rare",
+    "stars": {
+      "stars": "★★★★★★",
+      "value": 6
+    },
+    "thumbnail": "https://raw.githubusercontent.com/iujab/azurlane-images/main/thumbnails/xinuopu.png",
+    "wikiUrl": "https://azurlane.koumakan.jp/wiki/Sinop",
+    "class": "Sinop",
+    "hullType": "Battleship",
+    "nationality": "Northern Parliament",
+    "stats": {
+      "level100": {
+        "health": 7893,
+        "firepower": 377,
+        "torpedo": 0,
+        "evasion": 25,
+        "antiwar": 194,
+        "aviation": 0,
+        "reload": 132,
+        "speed": 27,
+        "luck": 29,
+        "accuracy": 57
+      },
+      "level120": {
+        "health": 8744,
+        "firepower": 397,
+        "torpedo": 0,
+        "evasion": 29,
+        "antiwar": 213,
+        "aviation": 0,
+        "reload": 139,
+        "speed": 27,
+        "luck": 29,
+        "accuracy": 64
+      }
+    },
+    "enhanceValue": {
+      "firepower": 80,
+      "torpedo": 0,
+      "aviation": 0,
+      "reload": 41
+    },
+    "slots": [
+      {
+        "type": "Artillery (Battleship)",
+        "minEfficiency": 1.1,
+        "maxEfficiency": 1.4
+      },
+      {
+        "type": "Artillery (Destroyer)",
+        "minEfficiency": 2,
+        "maxEfficiency": 2
+      },
+      {
+        "type": "Anti-Air Gun",
+        "minEfficiency": 1,
+        "maxEfficiency": 1
+      }
+    ],
+    "skills": [
+      {
+        "color": "yellow",
+        "names": {
+          "en": "The Decadent Little Imp"
+        },
+        "description": "During battle, increases the loading time of this ship's Main Guns by 25.0%; however, when this ship fires her Main Guns for the first time each battle, she gains Main Gun base +1 and +15.0% FP until the end of battle.\nOnce per battle, if this ship's total DMG taken reaches 5.0% of her Max HP, she gains the following effect: [Until the end of battle, whenever this ship fires her Main Guns: fires an additional Lv.10 special barrage (DMG is based on the skill's level).]\nWhen this ship takes DMG while her Main Guns are reloading: increases the FP and ACC of her next Main Gun attack by 3.0% (stacks up to 5 times)."
+      },
+      {
+        "color": "blue",
+        "names": {
+          "en": "Masochistic Delusions"
+        },
+        "description": "During battle, reduces this ship's SPD by 10, and absorbs 10.0% of the DMG taken by the frontmost Vanguard ship.\nOnce per battle, when this ship's HP falls below 60.0% as a result of DMG taken: this ship enters the [Masochistic] state for 10s (20s cooldown between activations).\nWhile this ship is in the [Masochistic] state: this ship is unable to fire her secondary guns, but her DMG absorption effect is increased to 15.0% and now covers the entire Vanguard fleet. When the [Masochistic] state ends: restores HP equal to 50.0% of the total DMG taken during the [Masochistic] state."
+      }
+    ],
+    "limitBreaks": [
+      [
+        "Main gun base +1",
+        "Main gun efficiency +5%"
+      ],
+      [
+        "Secondary gun base +2",
+        "Main gun efficiency +10%"
+      ],
+      [
+        "Main gun base +1",
+        "Main gun efficiency +15%"
+      ]
+    ],
+    "construction": {
+      "availableIn": {
+        "light": false,
+        "heavy": false,
+        "aviation": false,
+        "limited": true,
+        "exchange": false
+      }
+    },
+    "scrapValue": {
+      "coin": 3170,
+      "oil": 0,
+      "medal": 10
+    },
+    "fleetTech": {
+      "techPoints": {
+        "collection": 44,
+        "maxLimitBreak": 88,
+        "maxLevel": 66,
+        "total": 198
+      },
+      "statsBonus": {
+        "collection": {
+          "stat": "health",
+          "bonus": 2,
+          "applicable": [
+            "Battlecruiser",
+            "Battleship",
+            "Aviation Battleship"
+          ]
+        },
+        "maxLevel": {
+          "stat": "firepower",
+          "bonus": 1,
+          "applicable": [
+            "Battlecruiser",
+            "Battleship",
+            "Aviation Battleship"
+          ]
+        }
+      }
+    },
+    "obtainedFrom": {
+      "obtainedFrom": "Event: The Transfer Student of Veritas Academy"
+    },
+    "retrofit": false,
+    "misc": {
+      "voice": {
+        "name": "Yukari Amane"
+      }
+    },
+    "skins": [
+      {
+        "name": "Sinop",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xinuopu_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xinuopu_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xinuopu.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xinuopu_rw.webp",
+          "uncensored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xinuopu_n.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xinuopu_n_rw.webp",
+          "background": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xinuopu_bj.webp"
+        },
+        "info": {
+          "obtainedFrom": "Default",
+          "enClient": "Yes"
+        }
+      },
+      {
+        "name": "Rippling Delusions",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xinuopu_2_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xinuopu_2_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xinuopu_2.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xinuopu_2_rw.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xinuopu_2_n_rw.webp"
+        },
+        "info": {
+          "cost": 980,
+          "obtainedFrom": "Limited (Event)",
+          "enClient": "Yes"
+        }
+      }
+    ]
+  },
+  "70511": {
+    "id": "70511",
+    "names": {
+      "en": "Imperatritsa Mariya",
+      "jp": "インペラトリッツァ・マリーヤ",
+      "cn": "玛丽亚皇后",
+      "code": "SN Empress Maria"
+    },
+    "rarity": "Elite",
+    "stars": {
+      "stars": "★★★★★",
+      "value": 5
+    },
+    "thumbnail": "https://raw.githubusercontent.com/iujab/azurlane-images/main/thumbnails/maliyahuanghou.png",
+    "wikiUrl": "https://azurlane.koumakan.jp/wiki/Imperatritsa%20Mariya",
+    "class": "Imperatritsa Mariya",
+    "hullType": "Battleship",
+    "nationality": "Northern Parliament",
+    "stats": {
+      "level100": {
+        "health": 5660,
+        "firepower": 305,
+        "torpedo": 0,
+        "evasion": 20,
+        "antiwar": 202,
+        "aviation": 0,
+        "reload": 136,
+        "speed": 21,
+        "luck": 30,
+        "accuracy": 57
+      },
+      "level120": {
+        "health": 6256,
+        "firepower": 322,
+        "torpedo": 0,
+        "evasion": 23,
+        "antiwar": 221,
+        "aviation": 0,
+        "reload": 144,
+        "speed": 21,
+        "luck": 30,
+        "accuracy": 64
+      }
+    },
+    "enhanceValue": {
+      "firepower": 64,
+      "torpedo": 0,
+      "aviation": 0,
+      "reload": 42
+    },
+    "slots": [
+      {
+        "type": "Artillery (Battleship)",
+        "minEfficiency": 1,
+        "maxEfficiency": 1.3
+      },
+      {
+        "type": "Artillery (Destroyer)",
+        "minEfficiency": 2,
+        "maxEfficiency": 2
+      },
+      {
+        "type": "Anti-Air Gun",
+        "minEfficiency": 1,
+        "maxEfficiency": 1
+      }
+    ],
+    "skills": [
+      {
+        "color": "red",
+        "names": {
+          "en": "Explosions are my Art"
+        },
+        "description": "At the start of battle, increases this ship's FP and RLD by 15.0%. When this ship fires her Main Guns: 70% chance to fire a Lv.10 special barrage (DMG is based on the skill's level), reducing the ACC of enemies hit by this barrage by 10.0% for 8s."
+      },
+      {
+        "color": "yellow",
+        "names": {
+          "en": "Collecting is my Uniqueness"
+        },
+        "description": "At the start of battle, if there are no other ships in the Main Fleet: increases this ship's DMG dealt by 15.0%, and reduces the loading time of her first Main Gun salvo by 80.0%.If there are at least 2 ships in the Main Fleet: reduces this ship's DMG taken by 15.0%."
+      }
+    ],
+    "limitBreaks": [
+      [
+        "Main gun base +1",
+        "Main gun efficiency +5%"
+      ],
+      [
+        "Secondary gun base +2",
+        "Main gun efficiency +10%"
+      ],
+      [
+        "Main gun base +1",
+        "Main gun efficiency +15%"
+      ]
+    ],
+    "construction": {
+      "availableIn": {
+        "light": false,
+        "heavy": false,
+        "aviation": false,
+        "limited": true,
+        "exchange": false
+      }
+    },
+    "scrapValue": {
+      "coin": 3170,
+      "oil": 0,
+      "medal": 4
+    },
+    "fleetTech": {
+      "techPoints": {
+        "collection": 28,
+        "maxLimitBreak": 56,
+        "maxLevel": 42,
+        "total": 126
+      },
+      "statsBonus": {
+        "collection": {
+          "stat": "health",
+          "bonus": 1,
+          "applicable": [
+            "Battlecruiser",
+            "Battleship",
+            "Aviation Battleship"
+          ]
+        },
+        "maxLevel": {
+          "stat": "firepower",
+          "bonus": 1,
+          "applicable": [
+            "Battlecruiser",
+            "Battleship",
+            "Aviation Battleship"
+          ]
+        }
+      }
+    },
+    "obtainedFrom": {
+      "obtainedFrom": "Event: The Transfer Student of Veritas Academy"
+    },
+    "retrofit": false,
+    "misc": {
+      "voice": {
+        "name": "Ayaka Atsuchi"
+      }
+    },
+    "skins": [
+      {
+        "name": "Imperatritsa Mariya",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/maliyahuanghou_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/maliyahuanghou_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/maliyahuanghou.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/maliyahuanghou_rw.webp"
+        },
+        "info": {
+          "obtainedFrom": "Default",
+          "enClient": "Yes"
+        }
+      },
+      {
+        "name": "Swaying Emotions",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/maliyahuanghou_2_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/maliyahuanghou_2_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/maliyahuanghou_2.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/maliyahuanghou_2_rw.webp",
+          "uncensored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/maliyahuanghou_2_n.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/maliyahuanghou_2_n_rw.webp"
+        },
+        "info": {
+          "cost": 780,
           "obtainedFrom": "Limited (Event)",
           "enClient": "Yes"
         }
@@ -148706,6 +149284,166 @@
           "uncensored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/lingmin_alter_n.webp",
           "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/lingmin_alter_n_rw.webp",
           "background": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/lingmin_alter_bj.webp"
+        },
+        "info": {
+          "obtainedFrom": "Default",
+          "enClient": "Yes"
+        }
+      }
+    ]
+  },
+  "970114": {
+    "id": "970114",
+    "names": {
+      "en": "Kersaint META",
+      "jp": "ケルサン(META)",
+      "cn": "凯尔圣·META",
+      "code": "Soobrazitelny.META"
+    },
+    "rarity": "Elite",
+    "stars": {
+      "stars": "★★★★★",
+      "value": 5
+    },
+    "thumbnail": "https://raw.githubusercontent.com/iujab/azurlane-images/main/thumbnails/kaiersheng_alter.png",
+    "wikiUrl": "https://azurlane.koumakan.jp/wiki/Kersaint%20META",
+    "class": "Kersaint META",
+    "hullType": "Destroyer",
+    "nationality": "META",
+    "stats": {
+      "level100": {
+        "health": 1381,
+        "firepower": 100,
+        "torpedo": 212,
+        "evasion": 156,
+        "antiwar": 114,
+        "aviation": 0,
+        "reload": 129,
+        "speed": 43,
+        "luck": 44,
+        "accuracy": 135
+      },
+      "level120": {
+        "health": 1506,
+        "firepower": 107,
+        "torpedo": 227,
+        "evasion": 175,
+        "antiwar": 122,
+        "aviation": 0,
+        "reload": 140,
+        "speed": 43,
+        "luck": 44,
+        "accuracy": 151
+      }
+    },
+    "enhanceValue": {
+      "firepower": 0,
+      "torpedo": 0,
+      "aviation": 0,
+      "reload": 0
+    },
+    "slots": [
+      {
+        "type": "Artillery (Destroyer)",
+        "minEfficiency": 1.2,
+        "maxEfficiency": 1.4
+      },
+      {
+        "type": "Torpedo",
+        "minEfficiency": 1.35,
+        "maxEfficiency": 1.4
+      },
+      {
+        "type": "Anti-Air Gun",
+        "minEfficiency": 0.7,
+        "maxEfficiency": 0.75
+      }
+    ],
+    "skills": [
+      {
+        "color": "red",
+        "names": {
+          "en": "Judgment upon Sinners"
+        },
+        "description": "At the start of battle, increases this ship's AA and ASW by 10.0%. Every 20s during battle: restores 5.0% HP to the Iris or Vichya ship with the lowest HP percentage in the fleet, and activates one of the following effects:\n1) Increases this ship's FP and TRP by 20.0% for 10s;2) Increases this ship's Crit Rate and Crit DMG by 20.0% for 10s;3) Increases this ship's ACC and RLD by 20.0% for 10s."
+      },
+      {
+        "color": "yellow",
+        "names": {
+          "en": "Sin-Eaters' Purgation"
+        },
+        "description": "At the start of battle, increases this ship's Main Gun and Torpedo efficiency by 10.0%. When this ship fires her torpedoes: fires an additional Lv.10 special barrage (DMG is based on the skill's level). Enemies hit by this barrage take 12.0% more DMG from Kersaint META for 8s."
+      },
+      {
+        "color": "yellow",
+        "names": {
+          "en": "Cinders of Hope - Kersaint II"
+        },
+        "description": "Every 10 times this ship fires her Main Guns: fires a special barrage."
+      }
+    ],
+    "construction": {
+      "availableIn": {
+        "light": false,
+        "heavy": false,
+        "aviation": false,
+        "limited": true,
+        "exchange": false
+      }
+    },
+    "scrapValue": {
+      "coin": 1448,
+      "oil": 0,
+      "medal": 4
+    },
+    "fleetTech": {
+      "techPoints": {
+        "collection": 9,
+        "maxLimitBreak": 18,
+        "maxLevel": 13,
+        "total": 40
+      },
+      "statsBonus": {
+        "collection": {
+          "stat": "health",
+          "bonus": 1,
+          "applicable": [
+            "Destroyer",
+            "DDG",
+            "DDG"
+          ]
+        },
+        "maxLevel": {
+          "stat": "firepower",
+          "bonus": 1,
+          "applicable": [
+            "Destroyer",
+            "DDG",
+            "DDG"
+          ]
+        }
+      }
+    },
+    "obtainedFrom": {
+      "obtainedFrom": "Event: Cruise Missions"
+    },
+    "retrofit": false,
+    "misc": {
+      "voice": {
+        "name": "Yuka Iwahashi"
+      }
+    },
+    "skins": [
+      {
+        "name": "Kersaint META",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kaiersheng_alter_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kaiersheng_alter_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kaiersheng_alter.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kaiersheng_alter_rw.webp",
+          "uncensored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kaiersheng_alter_n.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kaiersheng_alter_n_rw.webp",
+          "background": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kaiersheng_alter_bj.webp"
         },
         "info": {
           "obtainedFrom": "Default",
