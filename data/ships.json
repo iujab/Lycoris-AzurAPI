@@ -39846,6 +39846,20 @@
           "obtainedFrom": "Skin Shop",
           "enClient": "Yes"
         }
+      },
+      {
+        "name": "White-Winged Prayer",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/daiduo_3_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/daiduo_3_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/daiduo_3.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/daiduo_3_rw.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/daiduo_3_n_rw.webp"
+        },
+        "info": {
+          "obtainedFrom": "Special",
+          "enClient": "Yes"
+        }
       }
     ]
   },
@@ -63052,6 +63066,21 @@
           "obtainedFrom": "Limited (Event)",
           "enClient": "Yes"
         }
+      },
+      {
+        "name": "Summoned by Angel of Love",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/daofeng_8_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/daofeng_8_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/daofeng_8.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/daofeng_8_rw.webp",
+          "uncensored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/daofeng_8_n.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/daofeng_8_n_rw.webp"
+        },
+        "info": {
+          "obtainedFrom": "Special",
+          "enClient": "Yes"
+        }
       }
     ]
   },
@@ -83766,7 +83795,7 @@
         },
         "info": {
           "cost": 900,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "enClient": "Yes"
         }
       }
