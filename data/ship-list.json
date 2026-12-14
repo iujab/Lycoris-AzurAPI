@@ -4560,6 +4560,12 @@
     "rarity": "Elite"
   },
   {
+    "id": "970115",
+    "name": "Le Terrible META",
+    "hullType": "Destroyer",
+    "rarity": "Super Rare"
+  },
+  {
     "id": "970201",
     "name": "Helena META",
     "hullType": "Light Cruiser",
