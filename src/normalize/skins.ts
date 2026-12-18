@@ -59,6 +59,31 @@ function isAlwaysAvailable(time: unknown): boolean {
  * build can't prove a suffix exists without a directory scan, and emitting
  * a URL that 404s is worse than skipping the preference.
  */
+/**
+ * Resolve the painting name to use for a skin's image files.
+ *
+ * Some skin rows reference a painting that the client never ships as its own
+ * art. ASMR companion rows (e.g. `hu_2_asmr`) duplicate an existing skin for
+ * the voice feature and reuse that skin's art, so when neither `{painting}`
+ * nor `{painting}_rw` exists we fall back to the painting without the
+ * `_asmr` suffix. Without a directory scan (`available` undefined) the
+ * painting is returned unchanged.
+ */
+export function resolvePainting(
+  painting: string,
+  available: Set<string> | undefined,
+): string {
+  if (available === undefined) return painting;
+  const exists = (p: string) => {
+    const lower = p.toLowerCase();
+    return available.has(lower) || available.has(`${lower}_rw`);
+  };
+  if (exists(painting)) return painting;
+  const stripped = painting.replace(/_asmr$/i, "");
+  if (stripped !== painting && exists(stripped)) return stripped;
+  return painting;
+}
+
 function preferredMainSuffix(
   painting: string,
   available: Set<string> | undefined,
@@ -143,8 +168,9 @@ export function normalizeSkins(inputs: SkinsInputs): { skins: Ship["skins"] } {
           : "(unnamed)";
 
     // Pick the preferred main image suffix (prefers _rw over plain).
-    const mainSuffix = preferredMainSuffix(row.painting, availablePaintings);
-    const image = `${base}/${row.painting}${mainSuffix}.webp`;
+    const painting = resolvePainting(row.painting, availablePaintings);
+    const mainSuffix = preferredMainSuffix(painting, availablePaintings);
+    const image = `${base}/${painting}${mainSuffix}.webp`;
 
     // shop info
     const shopId = row.shop_id;
@@ -194,7 +220,7 @@ export function normalizeSkins(inputs: SkinsInputs): { skins: Ship["skins"] } {
     };
 
     // Build variant images object
-    const images = buildVariantImages(row.painting, base, availablePaintings, mainSuffix);
+    const images = buildVariantImages(painting, base, availablePaintings, mainSuffix);
 
     skins.push({ name, image, images, info });
   }
