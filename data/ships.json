@@ -12183,6 +12183,30 @@
         "speed": 32.5,
         "luck": 65,
         "accuracy": 156
+      },
+      "level100Retrofit": {
+        "health": 3325,
+        "firepower": 163,
+        "torpedo": 0,
+        "evasion": 86,
+        "antiwar": 363,
+        "aviation": 0,
+        "reload": 171,
+        "speed": 32.5,
+        "luck": 65,
+        "accuracy": 155
+      },
+      "level120Retrofit": {
+        "health": 3640,
+        "firepower": 172,
+        "torpedo": 0,
+        "evasion": 97,
+        "antiwar": 389,
+        "aviation": 0,
+        "reload": 180,
+        "speed": 32.5,
+        "luck": 65,
+        "accuracy": 171
       }
     },
     "enhanceValue": {
@@ -12226,9 +12250,16 @@
       {
         "color": "red",
         "names": {
+          "en": "Lucky and Luxurious"
+        },
+        "description": "Increases this ship's FP by 10.0%. Every 25s: fires a Lv.10 special barrage (DMG is based on the skill's level); enemies hit by this barrage are inflicted with [Radar Designated] for 10s. During battle, increases the DMG taken by enemies with [Radar Designated] by 6.0%."
+      },
+      {
+        "color": "red",
+        "names": {
           "en": "All Out Assault II"
         },
-        "description": "Activates All Out Assault Ⅱ: Brooklyn Class once every 10 times the Main Guns are fired."
+        "description": "Activates All Out Assault II: Le Hardi once every 10 times the Main Guns are fired."
       }
     ],
     "limitBreaks": [
@@ -12289,7 +12320,7 @@
       ],
       "obtainedFrom": "Light ship Construction"
     },
-    "retrofit": false,
+    "retrofit": true,
     "misc": {
       "voice": {
         "name": "Yoko Hikasa"
@@ -12362,6 +12393,21 @@
           "cost": 1080,
           "obtainedFrom": "Limited (Event)",
           "live2dModel": true,
+          "enClient": "Yes"
+        }
+      },
+      {
+        "name": "St. Louis (Retrofit)",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/shengluyisi_g_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/shengluyisi_g_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/shengluyisi_g.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/shengluyisi_g_rw.webp",
+          "uncensored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/shengluyisi_g_n.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/shengluyisi_g_n_rw.webp"
+        },
+        "info": {
+          "obtainedFrom": "Special",
           "enClient": "Yes"
         }
       }
@@ -26270,6 +26316,20 @@
           "obtainedFrom": "Limited (Event)",
           "enClient": "Yes"
         }
+      },
+      {
+        "name": "Peaceful Sleep, Tranquil Dreams",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/yuekechengII_5_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/yuekechengII_5_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/yuekechengII_5.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/yuekechengII_5_rw.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/yuekechengII_5_n_rw.webp"
+        },
+        "info": {
+          "obtainedFrom": "Special",
+          "enClient": "Yes"
+        }
       }
     ]
   },
@@ -38017,7 +38077,7 @@
         },
         "info": {
           "cost": 880,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "enClient": "Yes"
         }
       },
@@ -53469,6 +53529,22 @@
           "obtainedFrom": "Limited (Event)",
           "enClient": "Yes"
         }
+      },
+      {
+        "name": "Awkward Fairy of the Arcade",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/aerbien_5_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/aerbien_5_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/aerbien_5.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/aerbien_5_rw.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/aerbien_5_n_rw.webp"
+        },
+        "info": {
+          "cost": 1260,
+          "obtainedFrom": "Limited (Event)",
+          "live2dModel": true,
+          "enClient": "Yes"
+        }
       }
     ]
   },
@@ -54811,7 +54887,7 @@
         },
         "info": {
           "cost": 980,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "enClient": "Yes"
         }
       },
@@ -92520,7 +92596,7 @@
         },
         "info": {
           "cost": 780,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "enClient": "Yes"
         }
       }
@@ -92706,7 +92782,7 @@
         },
         "info": {
           "cost": 780,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "enClient": "Yes"
         }
       },
@@ -96464,7 +96540,7 @@
         },
         "info": {
           "cost": 980,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "enClient": "Yes"
         }
       },
@@ -98678,7 +98754,7 @@
         },
         "info": {
           "cost": 980,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "enClient": "Yes"
         }
       }
@@ -103311,7 +103387,7 @@
         },
         "info": {
           "cost": 1180,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "live2dModel": true,
           "enClient": "Yes"
         }
@@ -105828,7 +105904,7 @@
         },
         "info": {
           "cost": 1180,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "live2dModel": true,
           "enClient": "Yes"
         }
@@ -109805,7 +109881,7 @@
         },
         "info": {
           "cost": 1180,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "live2dModel": true,
           "enClient": "Yes"
         }
@@ -133518,6 +133594,217 @@
       }
     ]
   },
+  "80110": {
+    "id": "80110",
+    "names": {
+      "en": "Le Fantasque",
+      "jp": "ル・ファンタスク",
+      "cn": "空想",
+      "code": "FFNF Le Fantasque"
+    },
+    "rarity": "Ultra Rare",
+    "stars": {
+      "stars": "★★★★★★",
+      "value": 6
+    },
+    "thumbnail": "https://raw.githubusercontent.com/iujab/azurlane-images/main/thumbnails/kongxiang.png",
+    "wikiUrl": "https://azurlane.koumakan.jp/wiki/Le%20Fantasque",
+    "class": "Le Fantasque Class",
+    "hullType": "Destroyer",
+    "nationality": "Iris Libre",
+    "stats": {
+      "level100": {
+        "health": 1786,
+        "firepower": 121,
+        "torpedo": 329,
+        "evasion": 231,
+        "antiwar": 147,
+        "aviation": 0,
+        "reload": 202,
+        "speed": 49.2,
+        "luck": 74,
+        "accuracy": 194
+      },
+      "level120": {
+        "health": 1979,
+        "firepower": 128,
+        "torpedo": 346,
+        "evasion": 262,
+        "antiwar": 161,
+        "aviation": 0,
+        "reload": 213,
+        "speed": 49.2,
+        "luck": 74,
+        "accuracy": 218
+      }
+    },
+    "enhanceValue": {
+      "firepower": 25,
+      "torpedo": 69,
+      "aviation": 0,
+      "reload": 62
+    },
+    "slots": [
+      {
+        "type": "Artillery (Destroyer)",
+        "minEfficiency": 1.3,
+        "maxEfficiency": 1.5
+      },
+      {
+        "type": "Torpedo",
+        "minEfficiency": 1.15,
+        "maxEfficiency": 1.2
+      },
+      {
+        "type": "Anti-Air Gun",
+        "minEfficiency": 1.15,
+        "maxEfficiency": 1.2
+      }
+    ],
+    "skills": [
+      {
+        "color": "yellow",
+        "names": {
+          "en": "A Story With a Dash of Romance"
+        },
+        "description": "When sortied: the fleet that this ship is in can use the special [Dash of Romance] formation. [Dash of Romance] increases the Vanguard fleet's EVA by 40.0% but reduces its FP by 8.0%.\nAs long as this ship is afloat, whenever a fleet that this ship is NOT in engages in battle: fires a Lv.10 supporting barrage 5s after the start of battle (DMG is based on the skill's level); when the flagship of that fleet launches her first Airstrike or fires her first Salvo during that battle: fires another Lv.10 supporting barrage (DMG is based on the skill's level), reducing the EVA of enemies hit by 5.0% for 5s.\nAt the start of battle, increases Le Fantasque-class ships' DMG dealt to enemies with lower EVA than Le Fantasque by 8.0%."
+      },
+      {
+        "color": "red",
+        "names": {
+          "en": "I'll Decide How This Story Ends!"
+        },
+        "description": "At the start of battle: increases this ship's FP and TRP by 20.0%. During battle, each time this ship fires her equipped Main Guns: fires an additional Lv.10 barrage (DMG is based on the skill's level), reducing the EVA of enemies hit by 5.0% for 3s (does not stack).\nDuring battle, when an allied Main Fleet ship fires a Salvo or launches an Airstrike: Le Fantasque enters the [Romantic Advent] state if she is currently not in the [Romantic Advent] state; upon doing so, she targets 1 enemy (prioritizes humanoid enemies) and increases its DMG taken by 5.0% for 5s. Additionally, activates one of the following effects depending on the type of attack performed by the ally which triggered [Romantic Advent]:\n1) If activated by a Salvo: increases Le Fantasque's FP by 15.0% for 5s, then fires a Lv.10 special barrage (DMG is based on the skill's level and this ship's FP; the barrage prioritizes the enemy targeted by [Romantic Advent]). If the fleet is in the [Dash of Romance] formation: Le Fantasque also performs a Lv.10 special slash attack.\n2) If activated by an Airstrike: increases Le Fantasque's AVI by 600 for 5s, then launches a Lv.10 special airstrike (DMG is based on the skill's level and this ship's AVI). If the fleet is in the [Dash of Romance] formation: also performs a sonar scan that renders enemy SSs detected for 5s;\n5s after entering the [Romantic Advent] state: Le Fantasque fires a Lv.10 special barrage lasting for 1.5s (DMG is based on the skill's level and this ship's TRP), then exits the [Romantic Advent] state."
+      },
+      {
+        "color": "blue",
+        "names": {
+          "en": "Guardian of Love and Happiness"
+        },
+        "description": "At the start of battle, increases this ship's EVA by 20.0%. Whenever this ship takes DMG: 15.0% chance to increase her SPD by 3 and reduce her DMG taken by 20.0% for 5s (8s cooldown between activations).\nDuring battle, each time this ship fires her torpedoes: restores 2.0% of this ship's Max HP; if the fleet is in the [Dash of Romance] formation when this effect activates: additionally restores 2.0% HP to the ship with the lowest HP percentage in the fleet.\nOnce per battle, when this ship's HP falls below 40.0% as a result of DMG taken: increases this ship's Evasion Rate by 10.0% for 5s; if the fleet is in the [Dash of Romance] formation: this ship additionally restores 2.0% HP per second for 5s."
+      },
+      {
+        "color": "red",
+        "names": {
+          "en": "All Out Assault II"
+        },
+        "description": "Activates All Out Assault II: Le Fantasque once every 10 times the Main Guns are fired."
+      }
+    ],
+    "limitBreaks": [
+      [
+        "Unlock All Out Assault",
+        "Main gun efficiency +5%"
+      ],
+      [
+        "Torpedo base +1",
+        "Torpedo preload +1",
+        "Main gun efficiency +10%"
+      ],
+      [
+        "Improve All Out Assault",
+        "All weapons' efficiency +5%"
+      ]
+    ],
+    "construction": {
+      "availableIn": {
+        "light": false,
+        "heavy": false,
+        "aviation": false,
+        "limited": true,
+        "exchange": false
+      }
+    },
+    "scrapValue": {
+      "coin": 1448,
+      "oil": 0,
+      "medal": 30
+    },
+    "fleetTech": {
+      "techPoints": {
+        "collection": 32,
+        "maxLimitBreak": 66,
+        "maxLevel": 50,
+        "total": 148
+      },
+      "statsBonus": {
+        "collection": {
+          "stat": "evasion",
+          "bonus": 1,
+          "applicable": [
+            "Destroyer",
+            "DDG",
+            "DDG"
+          ]
+        },
+        "maxLevel": {
+          "stat": "firepower",
+          "bonus": 1,
+          "applicable": [
+            "Destroyer",
+            "DDG",
+            "DDG"
+          ]
+        }
+      }
+    },
+    "obtainedFrom": {
+      "obtainedFrom": "Event: To You, My Hero"
+    },
+    "retrofit": false,
+    "misc": {
+      "voice": {
+        "name": "Aoi Koga"
+      }
+    },
+    "skins": [
+      {
+        "name": "Le Fantasque",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kongxiang_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kongxiang_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kongxiang.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kongxiang_rw.webp",
+          "uncensored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kongxiang_n.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kongxiang_n_rw.webp"
+        },
+        "info": {
+          "obtainedFrom": "Default",
+          "enClient": "Yes"
+        }
+      },
+      {
+        "name": "Fantastic Cinderella",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kongxiang_2_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kongxiang_2_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kongxiang_2.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kongxiang_2_rw.webp"
+        },
+        "info": {
+          "obtainedFrom": "Special",
+          "live2dModel": true,
+          "enClient": "Yes"
+        }
+      },
+      {
+        "name": "Fantastic Cinderella",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kongxiang_3_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kongxiang_3_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kongxiang_3.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kongxiang_3_rw.webp",
+          "uncensored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kongxiang_3_n.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kongxiang_3_n_rw.webp"
+        },
+        "info": {
+          "cost": 1680,
+          "obtainedFrom": "Limited (Event)",
+          "enClient": "Yes"
+        }
+      }
+    ]
+  },
   "80201": {
     "id": "80201",
     "names": {
@@ -133979,6 +134266,22 @@
           "obtainedFrom": "Limited (Event)",
           "enClient": "Yes"
         }
+      },
+      {
+        "name": "Sacramental Magic \"Performance\"",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/shengnvzhende_4_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/shengnvzhende_4_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/shengnvzhende_4.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/shengnvzhende_4_rw.webp",
+          "uncensored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/shengnvzhende_4_n.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/shengnvzhende_4_n_rw.webp"
+        },
+        "info": {
+          "cost": 1030,
+          "obtainedFrom": "Limited (Event)",
+          "enClient": "Yes"
+        }
       }
     ]
   },
@@ -134371,6 +134674,191 @@
         },
         "info": {
           "cost": 880,
+          "obtainedFrom": "Limited (Event)",
+          "enClient": "Yes"
+        }
+      }
+    ]
+  },
+  "80205": {
+    "id": "80205",
+    "names": {
+      "en": "Georges Leygues",
+      "jp": "ジョルジュ・レイグ",
+      "cn": "乔治·莱格",
+      "code": "FFNF Georges Leygues"
+    },
+    "rarity": "Super Rare",
+    "stars": {
+      "stars": "★★★★★★",
+      "value": 6
+    },
+    "thumbnail": "https://raw.githubusercontent.com/iujab/azurlane-images/main/thumbnails/qiaozhilaige.png",
+    "wikiUrl": "https://azurlane.koumakan.jp/wiki/Georges%20Leygues",
+    "class": "La Galissonnière-class",
+    "hullType": "Light Cruiser",
+    "nationality": "Iris Libre",
+    "stats": {
+      "level100": {
+        "health": 3176,
+        "firepower": 164,
+        "torpedo": 262,
+        "evasion": 110,
+        "antiwar": 315,
+        "aviation": 0,
+        "reload": 173,
+        "speed": 31,
+        "luck": 60,
+        "accuracy": 147
+      },
+      "level120": {
+        "health": 3518,
+        "firepower": 173,
+        "torpedo": 277,
+        "evasion": 125,
+        "antiwar": 344,
+        "aviation": 0,
+        "reload": 183,
+        "speed": 31,
+        "luck": 60,
+        "accuracy": 164
+      }
+    },
+    "enhanceValue": {
+      "firepower": 34,
+      "torpedo": 54,
+      "aviation": 0,
+      "reload": 53
+    },
+    "slots": [
+      {
+        "type": "Artillery (Light Cruiser)",
+        "minEfficiency": 1.45,
+        "maxEfficiency": 1.55
+      },
+      {
+        "type": "Torpedo",
+        "minEfficiency": 1.4,
+        "maxEfficiency": 1.5
+      },
+      {
+        "type": "Anti-Air Gun",
+        "minEfficiency": 0.9,
+        "maxEfficiency": 1
+      }
+    ],
+    "skills": [
+      {
+        "color": "red",
+        "names": {
+          "en": "Prune Away"
+        },
+        "description": "At the start of battle, increases this ship's FP and RLD by 20.0%. Every 15s during battle: fires a Lv.10 special barrage (DMG is based on the skill's level); enemies hit by this special barrage are inflicted with the [Pruned Away] status for 8s, reducing their SPD by 20.0% and increasing their DMG taken by 5.0% for 8s (this effect does not stack). If an enemy with [Pruned Away] is sunk by a subsequent attack: triggers this skill's Lv.10 special barrage again (DMG is based on the skill's level)."
+      },
+      {
+        "color": "blue",
+        "names": {
+          "en": "The Meticulous Targeteer"
+        },
+        "description": "At the start of battle, increases this ship's AA and EVA by 20.0%, and SPD by 4. Once per battle, when allied Vanguard ships have taken a total of 10 instances of DMG: until the end of battle, reduces this ship's SPD by 4, and reduces the Vanguard fleet's DMG taken by 10.0%."
+      },
+      {
+        "color": "red",
+        "names": {
+          "en": "All Out Assault II"
+        },
+        "description": "Activates All Out Assault II: Georges Leygues once every 8 times the Main Guns are fired."
+      }
+    ],
+    "limitBreaks": [
+      [
+        "Unlock All Out Assault",
+        "All weapons' efficiency +2%"
+      ],
+      [
+        "Torpedo base +1",
+        "Torpedo preload +1",
+        "All weapons' efficiency +3%"
+      ],
+      [
+        "Improve All Out Assault",
+        "All weapons' efficiency +5%"
+      ]
+    ],
+    "construction": {
+      "availableIn": {
+        "light": false,
+        "heavy": false,
+        "aviation": false,
+        "limited": true,
+        "exchange": false
+      }
+    },
+    "scrapValue": {
+      "coin": 1700,
+      "oil": 0,
+      "medal": 10
+    },
+    "fleetTech": {
+      "techPoints": {
+        "collection": 18,
+        "maxLimitBreak": 38,
+        "maxLevel": 28,
+        "total": 84
+      },
+      "statsBonus": {
+        "collection": {
+          "stat": "health",
+          "bonus": 2,
+          "applicable": [
+            "Light Cruiser"
+          ]
+        },
+        "maxLevel": {
+          "stat": "firepower",
+          "bonus": 1,
+          "applicable": [
+            "Light Cruiser"
+          ]
+        }
+      }
+    },
+    "obtainedFrom": {
+      "obtainedFrom": "Event: To You, My Hero"
+    },
+    "retrofit": false,
+    "misc": {
+      "voice": {
+        "name": "Saki Miyashita"
+      }
+    },
+    "skins": [
+      {
+        "name": "Georges Leygues",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qiaozhilaige_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qiaozhilaige_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qiaozhilaige.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qiaozhilaige_rw.webp",
+          "uncensored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qiaozhilaige_n.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qiaozhilaige_n_rw.webp"
+        },
+        "info": {
+          "obtainedFrom": "Default",
+          "enClient": "Yes"
+        }
+      },
+      {
+        "name": "Hopping to the Brink",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qiaozhilaige_2_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qiaozhilaige_2_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qiaozhilaige_2.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qiaozhilaige_2_rw.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qiaozhilaige_2_n_rw.webp"
+        },
+        "info": {
+          "cost": 980,
           "obtainedFrom": "Limited (Event)",
           "enClient": "Yes"
         }
@@ -135735,6 +136223,197 @@
         },
         "info": {
           "cost": 1180,
+          "obtainedFrom": "Limited (Event)",
+          "live2dModel": true,
+          "enClient": "Yes"
+        }
+      }
+    ]
+  },
+  "80504": {
+    "id": "80504",
+    "names": {
+      "en": "Normandie",
+      "jp": "ノルマンディー",
+      "cn": "诺曼底",
+      "code": "FFNF Normandie"
+    },
+    "rarity": "Ultra Rare",
+    "stars": {
+      "stars": "★★★★★★",
+      "value": 6
+    },
+    "thumbnail": "https://raw.githubusercontent.com/iujab/azurlane-images/main/thumbnails/nuomandi.png",
+    "wikiUrl": "https://azurlane.koumakan.jp/wiki/Normandie",
+    "class": "Alsace Class",
+    "hullType": "Battleship",
+    "nationality": "Iris Libre",
+    "stats": {
+      "level100": {
+        "health": 7762,
+        "firepower": 402,
+        "torpedo": 0,
+        "evasion": 35,
+        "antiwar": 253,
+        "aviation": 0,
+        "reload": 160,
+        "speed": 32,
+        "luck": 66,
+        "accuracy": 63
+      },
+      "level120": {
+        "health": 8579,
+        "firepower": 423,
+        "torpedo": 0,
+        "evasion": 40,
+        "antiwar": 276,
+        "aviation": 0,
+        "reload": 169,
+        "speed": 32,
+        "luck": 66,
+        "accuracy": 71
+      }
+    },
+    "enhanceValue": {
+      "firepower": 85,
+      "torpedo": 0,
+      "aviation": 0,
+      "reload": 49
+    },
+    "slots": [
+      {
+        "type": "Artillery (Battleship)",
+        "minEfficiency": 1.2,
+        "maxEfficiency": 1.5
+      },
+      {
+        "type": "Artillery (Destroyer)",
+        "minEfficiency": 2,
+        "maxEfficiency": 2
+      },
+      {
+        "type": "Anti-Air Gun",
+        "minEfficiency": 1,
+        "maxEfficiency": 1
+      }
+    ],
+    "skills": [
+      {
+        "color": "red",
+        "names": {
+          "en": "Doomsday Burst: Judgment Cannon"
+        },
+        "description": "Increases this ship's Salvo capacity by 1. At the start of battle, increases this ship's FP by 15.0% and RLD by 10.0%. 3s after this ship fires her second Salvo each battle: instantly loads 1 additional Salvo (does not affect any Salvos that are currently reloading, and cannot exceed the Salvo capacity limit), then increases this ship's AA and EVA by 10.0% until the end of battle."
+      },
+      {
+        "color": "blue",
+        "names": {
+          "en": "Spear Module: Ordershaper"
+        },
+        "description": "When this ship fires her equipped Main Guns: performs a Lv.10 special spear attack, creating a damaging zone around the point of impact that lasts for 3s (DMG is based on the skill's level); enemies inside the zone are inflicted with 1 stack of [Ordershaper] (1 stack is removed when the zone disappears or when the affected target leaves the zone). Enemies with [Ordershaper] have their AA reduced by 3.0%, SPD reduced by 60.0%, and take DMG over time for each stack of [Ordershaper] (DMG is based on the skill's level). When a stack of [Ordershaper] is removed, the affected target's speed becomes 0 for 1s, then gradually recovers over 2s. If any enemies with [Ordershaper] are present on the battlefield: reduces the Vanguard fleet's DMG taken by 10.0%. Once per battle, if an allied ship's HP falls below 25.0% as a result of DMG taken: Normandie's next special spear attack restores 12.0% of that ship's Max HP."
+      },
+      {
+        "color": "yellow",
+        "names": {
+          "en": "Conquérante Unit: Invincible March"
+        },
+        "description": "At the start of battle: increases the whole fleet's ACC by 8.0% (increases Iris Libre and Vichya Dominion ships' ACC by 12.0%). As long as this ship is afloat, whenever a fleet that this ship is NOT in engages in battle: at the start of battle, increases the FP of BBs, BCs, and BBVs in that fleet by 8.0%; then, 18s after the start of battle: fires a Lv.10 supporting barrage (DMG is based on the skill's level)."
+      }
+    ],
+    "limitBreaks": [
+      [
+        "Main gun preload +1",
+        "Main gun base +1",
+        "Main gun efficiency +5%"
+      ],
+      [
+        "Secondary Gun base +2",
+        "Main gun efficiency +10%"
+      ],
+      [
+        "Main gun base +1",
+        "Main gun efficiency +15%"
+      ]
+    ],
+    "construction": {
+      "availableIn": {
+        "light": false,
+        "heavy": false,
+        "aviation": false,
+        "limited": true,
+        "exchange": false
+      }
+    },
+    "scrapValue": {
+      "coin": 3170,
+      "oil": 0,
+      "medal": 30
+    },
+    "fleetTech": {
+      "techPoints": {
+        "collection": 56,
+        "maxLimitBreak": 114,
+        "maxLevel": 86,
+        "total": 256
+      },
+      "statsBonus": {
+        "collection": {
+          "stat": "health",
+          "bonus": 2,
+          "applicable": [
+            "Battlecruiser",
+            "Battleship",
+            "Aviation Battleship"
+          ]
+        },
+        "maxLevel": {
+          "stat": "firepower",
+          "bonus": 1,
+          "applicable": [
+            "Battlecruiser",
+            "Battleship",
+            "Aviation Battleship"
+          ]
+        }
+      }
+    },
+    "obtainedFrom": {
+      "obtainedFrom": "Event: To You, My Hero"
+    },
+    "retrofit": false,
+    "misc": {
+      "voice": {
+        "name": "Yuuka Aisaka"
+      }
+    },
+    "skins": [
+      {
+        "name": "Normandie",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/nuomandi_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/nuomandi_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/nuomandi.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/nuomandi_rw.webp",
+          "uncensored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/nuomandi_n.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/nuomandi_n_rw.webp"
+        },
+        "info": {
+          "obtainedFrom": "Default",
+          "enClient": "Yes"
+        }
+      },
+      {
+        "name": "Who Shall be Conquered Tonight?",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/nuomandi_2_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/nuomandi_2_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/nuomandi_2.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/nuomandi_2_rw.webp",
+          "uncensored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/nuomandi_2_n.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/nuomandi_2_n_rw.webp"
+        },
+        "info": {
+          "cost": 1260,
           "obtainedFrom": "Limited (Event)",
           "live2dModel": true,
           "enClient": "Yes"
@@ -140027,6 +140706,380 @@
       }
     ]
   },
+  "90115": {
+    "id": "90115",
+    "names": {
+      "en": "Cassard",
+      "jp": "カサール",
+      "cn": "卡萨尔",
+      "code": "MNF Cassard"
+    },
+    "rarity": "Elite",
+    "stars": {
+      "stars": "★★★★★",
+      "value": 5
+    },
+    "thumbnail": "https://raw.githubusercontent.com/iujab/azurlane-images/main/thumbnails/kasaer.png",
+    "wikiUrl": "https://azurlane.koumakan.jp/wiki/Cassard",
+    "class": "Vauquelin Class ",
+    "hullType": "Destroyer",
+    "nationality": "Vichya Dominion",
+    "stats": {
+      "level100": {
+        "health": 1591,
+        "firepower": 119,
+        "torpedo": 271,
+        "evasion": 221,
+        "antiwar": 138,
+        "aviation": 0,
+        "reload": 186,
+        "speed": 43.2,
+        "luck": 50,
+        "accuracy": 194
+      },
+      "level120": {
+        "health": 1763,
+        "firepower": 126,
+        "torpedo": 286,
+        "evasion": 249,
+        "antiwar": 152,
+        "aviation": 0,
+        "reload": 197,
+        "speed": 43.2,
+        "luck": 50,
+        "accuracy": 218
+      }
+    },
+    "enhanceValue": {
+      "firepower": 24,
+      "torpedo": 56,
+      "aviation": 0,
+      "reload": 57
+    },
+    "slots": [
+      {
+        "type": "Artillery (Destroyer)",
+        "minEfficiency": 1.2,
+        "maxEfficiency": 1.4
+      },
+      {
+        "type": "Torpedo",
+        "minEfficiency": 1.35,
+        "maxEfficiency": 1.4
+      },
+      {
+        "type": "Anti-Air Gun",
+        "minEfficiency": 0.7,
+        "maxEfficiency": 0.75
+      }
+    ],
+    "skills": [
+      {
+        "color": "red",
+        "names": {
+          "en": "Greedy Gunslinger"
+        },
+        "description": "3s after the start of battle, and every 15s during battle: fires a Lv.10 special barrage (DMG is based on the skill's level). Every 5s, and every time this ship defeats an enemy: increases this ship's FP and RLD by 5.0% until the end of battle (stacks up to 4 times)."
+      },
+      {
+        "color": "blue",
+        "names": {
+          "en": "Steadfast Pursuit"
+        },
+        "description": "At the start of battle: increases this ship's TRP and EVA by 15.0%. Once per battle, if another Vanguard ship falls below 20.0% Max HP as a result of DMG taken: reduces that ship's DMG taken by 15.0% until the end of battle; if that ship is an Iris Libre or Vichya Dominion ship: also restores 8.0% of that ship's Max HP."
+      },
+      {
+        "color": "red",
+        "names": {
+          "en": "All Out Assault II"
+        },
+        "description": "Activates All Out Assault Ⅱ: Vauquelin-class once every 10 times the Main Guns are fired."
+      }
+    ],
+    "limitBreaks": [
+      [
+        "Unlock All Out Assault I",
+        "Main gun efficiency +5%"
+      ],
+      [
+        "Torpedo base +1",
+        "Torpedo preload +1",
+        "Main gun efficiency +10%"
+      ],
+      [
+        "Improve All Out Assault",
+        "All weapons' efficiency +5%"
+      ]
+    ],
+    "construction": {
+      "availableIn": {
+        "light": false,
+        "heavy": false,
+        "aviation": false,
+        "limited": true,
+        "exchange": false
+      }
+    },
+    "scrapValue": {
+      "coin": 1448,
+      "oil": 0,
+      "medal": 4
+    },
+    "fleetTech": {
+      "techPoints": {
+        "collection": 16,
+        "maxLimitBreak": 32,
+        "maxLevel": 24,
+        "total": 72
+      },
+      "statsBonus": {
+        "collection": {
+          "stat": "health",
+          "bonus": 1,
+          "applicable": [
+            "Destroyer",
+            "DDG",
+            "DDG"
+          ]
+        },
+        "maxLevel": {
+          "stat": "firepower",
+          "bonus": 1,
+          "applicable": [
+            "Destroyer",
+            "DDG",
+            "DDG"
+          ]
+        }
+      }
+    },
+    "obtainedFrom": {
+      "obtainedFrom": "Event: To You, My Hero"
+    },
+    "retrofit": false,
+    "misc": {
+      "voice": {
+        "name": "Yuka Iwahashi"
+      }
+    },
+    "skins": [
+      {
+        "name": "Cassard",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kasaer_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kasaer_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kasaer.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kasaer_rw.webp"
+        },
+        "info": {
+          "obtainedFrom": "Default",
+          "enClient": "Yes"
+        }
+      },
+      {
+        "name": "Une Nuit de Réjouissance!",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kasaer_2_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kasaer_2_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kasaer_2.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kasaer_2_rw.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kasaer_2_n_rw.webp"
+        },
+        "info": {
+          "cost": 780,
+          "obtainedFrom": "Limited (Event)",
+          "enClient": "Yes"
+        }
+      }
+    ]
+  },
+  "90116": {
+    "id": "90116",
+    "names": {
+      "en": "Chevalier Paul",
+      "jp": "シュヴァリエ・ポール",
+      "cn": "骑士保罗",
+      "code": "MNF Chevalier Paul"
+    },
+    "rarity": "Elite",
+    "stars": {
+      "stars": "★★★★★",
+      "value": 5
+    },
+    "thumbnail": "https://raw.githubusercontent.com/iujab/azurlane-images/main/thumbnails/qishibaoluo.png",
+    "wikiUrl": "https://azurlane.koumakan.jp/wiki/Chevalier%20Paul",
+    "class": "Vauquelin Class ",
+    "hullType": "Destroyer",
+    "nationality": "Vichya Dominion",
+    "stats": {
+      "level100": {
+        "health": 1591,
+        "firepower": 122,
+        "torpedo": 274,
+        "evasion": 221,
+        "antiwar": 142,
+        "aviation": 0,
+        "reload": 186,
+        "speed": 43.2,
+        "luck": 41,
+        "accuracy": 191
+      },
+      "level120": {
+        "health": 1763,
+        "firepower": 129,
+        "torpedo": 290,
+        "evasion": 249,
+        "antiwar": 156,
+        "aviation": 0,
+        "reload": 197,
+        "speed": 43.2,
+        "luck": 41,
+        "accuracy": 214
+      }
+    },
+    "enhanceValue": {
+      "firepower": 25,
+      "torpedo": 57,
+      "aviation": 0,
+      "reload": 57
+    },
+    "slots": [
+      {
+        "type": "Artillery (Destroyer)",
+        "minEfficiency": 1.2,
+        "maxEfficiency": 1.4
+      },
+      {
+        "type": "Torpedo",
+        "minEfficiency": 1.35,
+        "maxEfficiency": 1.4
+      },
+      {
+        "type": "Anti-Air Gun",
+        "minEfficiency": 0.7,
+        "maxEfficiency": 0.75
+      }
+    ],
+    "skills": [
+      {
+        "color": "blue",
+        "names": {
+          "en": "Savior's Shieldwings"
+        },
+        "description": "At the start of battle, reduces this ship's DMG taken by 15.0% and increases this ship's EVA by 15.0%. Every 20s: generates a barrier that can absorb up to 6.0% of this ship's Max HP, lasting for 10s. When this effect is activated: 70% chance to additionally reduce the Vanguard fleet's DMG taken by 50.0% for 8s."
+      },
+      {
+        "color": "red",
+        "names": {
+          "en": "The Swordsworn Chevalier"
+        },
+        "description": "At the start of battle, increases this ship's FP and TRP by 15.0%. Every 20s: fires a Lv.10 special barrage (DMG is based on the skill's level); enemies hit by this barrage take 10.0% increased DMG from Chevalier Paul for 10s."
+      },
+      {
+        "color": "red",
+        "names": {
+          "en": "All Out Assault II"
+        },
+        "description": "Activates All Out Assault Ⅱ: Vauquelin-class once every 10 times the Main Guns are fired."
+      }
+    ],
+    "limitBreaks": [
+      [
+        "Unlock All Out Assault I",
+        "Main gun efficiency +5%"
+      ],
+      [
+        "Torpedo base +1",
+        "Torpedo preload +1",
+        "Main gun efficiency +10%"
+      ],
+      [
+        "Improve All Out Assault",
+        "All weapons' efficiency +5%"
+      ]
+    ],
+    "construction": {
+      "availableIn": {
+        "light": false,
+        "heavy": false,
+        "aviation": false,
+        "limited": true,
+        "exchange": false
+      }
+    },
+    "scrapValue": {
+      "coin": 1448,
+      "oil": 0,
+      "medal": 4
+    },
+    "fleetTech": {
+      "techPoints": {
+        "collection": 16,
+        "maxLimitBreak": 32,
+        "maxLevel": 24,
+        "total": 72
+      },
+      "statsBonus": {
+        "collection": {
+          "stat": "health",
+          "bonus": 1,
+          "applicable": [
+            "Destroyer",
+            "DDG",
+            "DDG"
+          ]
+        },
+        "maxLevel": {
+          "stat": "firepower",
+          "bonus": 1,
+          "applicable": [
+            "Destroyer",
+            "DDG",
+            "DDG"
+          ]
+        }
+      }
+    },
+    "obtainedFrom": {
+      "obtainedFrom": "Event: To You, My Hero"
+    },
+    "retrofit": false,
+    "misc": {
+      "voice": {
+        "name": "Tomoka Noda"
+      }
+    },
+    "skins": [
+      {
+        "name": "Chevalier Paul",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qishibaoluo_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qishibaoluo_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qishibaoluo.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qishibaoluo_rw.webp"
+        },
+        "info": {
+          "obtainedFrom": "Default",
+          "enClient": "Yes"
+        }
+      },
+      {
+        "name": "Cowering Beneath the Bar Counter",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qishibaoluo_2_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qishibaoluo_2_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qishibaoluo_2.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qishibaoluo_2_rw.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/qishibaoluo_2_n_rw.webp"
+        },
+        "info": {
+          "cost": 780,
+          "obtainedFrom": "Limited (Event)",
+          "enClient": "Yes"
+        }
+      }
+    ]
+  },
   "90201": {
     "id": "90201",
     "names": {
@@ -140042,7 +141095,7 @@
     },
     "thumbnail": "https://raw.githubusercontent.com/iujab/azurlane-images/main/thumbnails/90201.png",
     "wikiUrl": "https://azurlane.koumakan.jp/wiki/La%20Galissonni%C3%A8re",
-    "class": "La Galissonnière Class",
+    "class": "La Galissonnière-class",
     "hullType": "Light Cruiser",
     "nationality": "Vichya Dominion",
     "stats": {
@@ -140252,7 +141305,7 @@
     },
     "thumbnail": "https://raw.githubusercontent.com/iujab/azurlane-images/main/thumbnails/90202.png",
     "wikiUrl": "https://azurlane.koumakan.jp/wiki/Marseillaise",
-    "class": "La Galissonnière Class",
+    "class": "La Galissonnière-class",
     "hullType": "Light Cruiser",
     "nationality": "Vichya Dominion",
     "stats": {
@@ -155062,6 +156115,172 @@
           "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/gangute_alter_rw.webp",
           "uncensored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/gangute_alter_n.webp",
           "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/gangute_alter_n_rw.webp"
+        },
+        "info": {
+          "obtainedFrom": "Default",
+          "enClient": "Yes"
+        }
+      }
+    ]
+  },
+  "970511": {
+    "id": "970511",
+    "names": {
+      "en": "Clemenceau META",
+      "jp": "クレマンソー(META)",
+      "cn": "克莱蒙梭·META",
+      "code": "Clemenceau.META"
+    },
+    "rarity": "Super Rare",
+    "stars": {
+      "stars": "★★★★★★",
+      "value": 6
+    },
+    "thumbnail": "https://raw.githubusercontent.com/iujab/azurlane-images/main/thumbnails/kelaimengsuo_alter.png",
+    "wikiUrl": "https://azurlane.koumakan.jp/wiki/Clemenceau%20META",
+    "class": "Clemenceau META",
+    "hullType": "Battleship",
+    "nationality": "META",
+    "stats": {
+      "level100": {
+        "health": 5776,
+        "firepower": 321,
+        "torpedo": 0,
+        "evasion": 29,
+        "antiwar": 187,
+        "aviation": 0,
+        "reload": 108,
+        "speed": 32,
+        "luck": 60,
+        "accuracy": 47
+      },
+      "level120": {
+        "health": 6279,
+        "firepower": 342,
+        "torpedo": 0,
+        "evasion": 33,
+        "antiwar": 201,
+        "aviation": 0,
+        "reload": 117,
+        "speed": 32,
+        "luck": 60,
+        "accuracy": 53
+      }
+    },
+    "enhanceValue": {
+      "firepower": 0,
+      "torpedo": 0,
+      "aviation": 0,
+      "reload": 0
+    },
+    "slots": [
+      {
+        "type": "Artillery (Battleship)",
+        "minEfficiency": 1.3,
+        "maxEfficiency": 1.6
+      },
+      {
+        "type": "Artillery (Destroyer)",
+        "minEfficiency": 2,
+        "maxEfficiency": 2
+      },
+      {
+        "type": "Anti-Air Gun",
+        "minEfficiency": 0.7,
+        "maxEfficiency": 0.7
+      }
+    ],
+    "skills": [
+      {
+        "color": "red",
+        "names": {
+          "en": "Corona of the Black Sun"
+        },
+        "description": "At the start of battle, increases this ship's FP and ACC by 15.0%. At the start of battle, and every time this ship finishes loading a Salvo: inflicts [Black Sun's Judgment] on one random enemy (prioritizes humanoid enemies), increasing its DMG taken from Clemenceau META by 10.0% (does not stack).\nWhen this ship fires a Salvo: fires a Lv.10 special barrage (DMG is based on the skill's level); additionally, if there is another META, Iris Libre, or Vichya Dominion ship in the fleet: reduces the SPD of all enemies with [Black Sun's Judgment] to 0 for 1.5s, and reduces their FP, TRP, and AVI by 10.0% for 3s."
+      },
+      {
+        "color": "yellow",
+        "names": {
+          "en": "The Dawnstar of Hope"
+        },
+        "description": "At the start of battle, increases this ship's AA by 15.0%; if there is at least one Iris Libre or Vichya Dominion ship in the fleet: increases this ship's RLD by 15.0%; if there is at least one other META ship in the fleet: increases this ship's Main Gun Crit Rate by 15.0%. If this ship is in the Flagship position: increases this ship's EVA by 15.0%, and reduces the number of ships needed to activate the RLD and Main Gun Crit Rate-increasing effects of this skill by 1."
+      },
+      {
+        "color": "red",
+        "names": {
+          "en": "Gospel of the Order"
+        },
+        "description": "At the start of battle, increases this ship's Main Gun Crit DMG by 15.0%; additionally, this ship's first manually aimed salvo of each battle is guaranteed to critically hit. During battle, reduces this ship's shelling and torpedo DMG taken by 10.0%. When this ship fires a Salvo: if this ship has the lowest current percentage of HP, restores 2.0% of this ship's Max HP."
+      },
+      {
+        "color": "yellow",
+        "names": {
+          "en": "Cinders of Hope - Clemenceau II"
+        },
+        "description": "[Operation Siren]\nWhen fighting humanoid Siren fleets or Boss fleets: increases this ship's DMG dealt by 8.0%."
+      }
+    ],
+    "construction": {
+      "availableIn": {
+        "light": false,
+        "heavy": false,
+        "aviation": false,
+        "limited": true,
+        "exchange": false
+      }
+    },
+    "scrapValue": {
+      "coin": 3170,
+      "oil": 0,
+      "medal": 10
+    },
+    "fleetTech": {
+      "techPoints": {
+        "collection": 24,
+        "maxLimitBreak": 48,
+        "maxLevel": 36,
+        "total": 108
+      },
+      "statsBonus": {
+        "collection": {
+          "stat": "health",
+          "bonus": 1,
+          "applicable": [
+            "Battlecruiser",
+            "Battleship",
+            "Aviation Battleship"
+          ]
+        },
+        "maxLevel": {
+          "stat": "firepower",
+          "bonus": 2,
+          "applicable": [
+            "Battlecruiser",
+            "Battleship",
+            "Aviation Battleship"
+          ]
+        }
+      }
+    },
+    "obtainedFrom": {
+      "obtainedFrom": "Event: To You, My Hero"
+    },
+    "retrofit": false,
+    "misc": {
+      "voice": {
+        "name": "Yurina Amami"
+      }
+    },
+    "skins": [
+      {
+        "name": "Clemenceau META",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kelaimengsuo_alter_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kelaimengsuo_alter_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kelaimengsuo_alter.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kelaimengsuo_alter_rw.webp",
+          "uncensored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kelaimengsuo_alter_n.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/kelaimengsuo_alter_n_rw.webp"
         },
         "info": {
           "obtainedFrom": "Default",

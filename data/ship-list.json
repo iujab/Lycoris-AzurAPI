@@ -4050,6 +4050,12 @@
     "rarity": "Elite"
   },
   {
+    "id": "80110",
+    "name": "Le Fantasque",
+    "hullType": "Destroyer",
+    "rarity": "Ultra Rare"
+  },
+  {
     "id": "80201",
     "name": "Émile Bertin",
     "hullType": "Light Cruiser",
@@ -4072,6 +4078,12 @@
     "name": "Duguay-Trouin",
     "hullType": "Light Cruiser",
     "rarity": "Elite"
+  },
+  {
+    "id": "80205",
+    "name": "Georges Leygues",
+    "hullType": "Light Cruiser",
+    "rarity": "Super Rare"
   },
   {
     "id": "80301",
@@ -4112,6 +4124,12 @@
   {
     "id": "80503",
     "name": "Alsace",
+    "hullType": "Battleship",
+    "rarity": "Ultra Rare"
+  },
+  {
+    "id": "80504",
+    "name": "Normandie",
     "hullType": "Battleship",
     "rarity": "Ultra Rare"
   },
@@ -4246,6 +4264,18 @@
     "name": "L'Audacieux",
     "hullType": "Destroyer",
     "rarity": "Super Rare"
+  },
+  {
+    "id": "90115",
+    "name": "Cassard",
+    "hullType": "Destroyer",
+    "rarity": "Elite"
+  },
+  {
+    "id": "90116",
+    "name": "Chevalier Paul",
+    "hullType": "Destroyer",
+    "rarity": "Elite"
   },
   {
     "id": "90201",
@@ -4772,6 +4802,12 @@
   {
     "id": "970510",
     "name": "Gangut META",
+    "hullType": "Battleship",
+    "rarity": "Super Rare"
+  },
+  {
+    "id": "970511",
+    "name": "Clemenceau META",
     "hullType": "Battleship",
     "rarity": "Super Rare"
   },
