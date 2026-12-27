@@ -15528,6 +15528,21 @@
           "obtainedFrom": "Skin Shop",
           "enClient": "Yes"
         }
+      },
+      {
+        "name": "Fargo's Special Service",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/fage_3_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/fage_3_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/fage_3.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/fage_3_rw.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/fage_3_n_rw.webp"
+        },
+        "info": {
+          "cost": 1030,
+          "obtainedFrom": "Limited (Event)",
+          "enClient": "Yes"
+        }
       }
     ]
   },
@@ -26327,7 +26342,8 @@
           "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/yuekechengII_5_n_rw.webp"
         },
         "info": {
-          "obtainedFrom": "Special",
+          "cost": 980,
+          "obtainedFrom": "Limited (Event)",
           "enClient": "Yes"
         }
       }
@@ -32156,7 +32172,7 @@
         },
         "info": {
           "cost": 980,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "enClient": "Yes"
         }
       }
@@ -57836,6 +57852,30 @@
           "obtainedFrom": "Default",
           "enClient": "Yes"
         }
+      },
+      {
+        "name": "Bunny Spy on the Trail of Secrets",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/dengken_2_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/dengken_2_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/dengken_2.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/dengken_2_rw.webp",
+          "uncensored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/dengken_2_n.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/dengken_2_n_rw.webp"
+        },
+        "info": {
+          "cost": 1050,
+          "obtainedFrom": "Limited (Event)",
+          "enClient": "Yes"
+        }
+      },
+      {
+        "name": "Bunny Spy on the Trail of Secrets",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/dengken_2_asmr.webp",
+        "info": {
+          "obtainedFrom": "Special",
+          "enClient": "Yes"
+        }
       }
     ]
   },
@@ -66210,10 +66250,11 @@
       },
       {
         "name": "Sports Festival Preparations",
-        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xiaoyue_2.webp",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xiaoyue_2_rw.webp",
         "images": {
-          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xiaoyue_2.webp",
-          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xiaoyue_2.webp"
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xiaoyue_2_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xiaoyue_2.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/xiaoyue_2_rw.webp"
         },
         "info": {
           "cost": 780,
@@ -75929,7 +75970,7 @@
         },
         "info": {
           "cost": 880,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "enClient": "Yes"
         }
       }
@@ -86693,7 +86734,7 @@
         },
         "info": {
           "cost": 1180,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "live2dModel": true,
           "enClient": "Yes"
         }
@@ -91811,7 +91852,7 @@
         },
         "info": {
           "cost": 980,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "enClient": "Yes"
         }
       },
@@ -91998,6 +92039,21 @@
         },
         "info": {
           "obtainedFrom": "Default",
+          "enClient": "Yes"
+        }
+      },
+      {
+        "name": "A Toast Under the Dancing Shadows",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/gaoliang_2_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/gaoliang_2_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/gaoliang_2.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/gaoliang_2_rw.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/gaoliang_2_n_rw.webp"
+        },
+        "info": {
+          "cost": 980,
+          "obtainedFrom": "Limited (Event)",
           "enClient": "Yes"
         }
       }
@@ -98570,7 +98626,7 @@
         },
         "info": {
           "cost": 880,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "enClient": "Yes"
         }
       }
@@ -111031,6 +111087,22 @@
         },
         "info": {
           "obtainedFrom": "Default",
+          "enClient": "Yes"
+        }
+      },
+      {
+        "name": "Treasure-Guarding Dragon",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/makesi_2_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/makesi_2_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/makesi_2.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/makesi_2_rw.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/makesi_2_n_rw.webp"
+        },
+        "info": {
+          "cost": 1260,
+          "obtainedFrom": "Limited (Event)",
+          "live2dModel": true,
           "enClient": "Yes"
         }
       }
@@ -123645,7 +123717,7 @@
         },
         "info": {
           "cost": 1180,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "live2dModel": true,
           "enClient": "Yes"
         }
@@ -131639,7 +131711,7 @@
         },
         "info": {
           "cost": 1180,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "live2dModel": true,
           "enClient": "Yes"
         }
@@ -136227,6 +136299,37 @@
           "live2dModel": true,
           "enClient": "Yes"
         }
+      },
+      {
+        "name": "Hands Bound, Fantasy Unbound",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/aersasi_4_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/aersasi_4_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/aersasi_4.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/aersasi_4_rw.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/aersasi_4_n_rw.webp"
+        },
+        "info": {
+          "cost": 1680,
+          "obtainedFrom": "Limited (Event)",
+          "live2dModel": true,
+          "enClient": "Yes"
+        }
+      },
+      {
+        "name": "Hands Bound, Fantasy Unbound",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/aersasi_5_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/aersasi_5_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/aersasi_5.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/aersasi_5_rw.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/aersasi_5_n_rw.webp"
+        },
+        "info": {
+          "obtainedFrom": "Special",
+          "live2dModel": true,
+          "enClient": "Yes"
+        }
       }
     ]
   },
@@ -138328,7 +138431,7 @@
         },
         "info": {
           "cost": 880,
-          "obtainedFrom": "Limited (Event)",
+          "obtainedFrom": "Skin Shop",
           "enClient": "Yes"
         }
       }
@@ -138499,6 +138602,22 @@
         },
         "info": {
           "obtainedFrom": "Default",
+          "enClient": "Yes"
+        }
+      },
+      {
+        "name": "Somebunny's Secret Spot",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/baofengyu_2_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/baofengyu_2_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/baofengyu_2.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/baofengyu_2_rw.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/baofengyu_2_n_rw.webp"
+        },
+        "info": {
+          "cost": 980,
+          "obtainedFrom": "Limited (Event)",
+          "live2dModel": true,
           "enClient": "Yes"
         }
       }
@@ -144321,6 +144440,22 @@
         },
         "info": {
           "obtainedFrom": "Default",
+          "enClient": "Yes"
+        }
+      },
+      {
+        "name": "Customer Hogger",
+        "image": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/waerpalaisuo_3_rw.webp",
+        "images": {
+          "default": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/waerpalaisuo_3_rw.webp",
+          "censored": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/waerpalaisuo_3.webp",
+          "censored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/waerpalaisuo_3_rw.webp",
+          "uncensored_nobg": "https://raw.githubusercontent.com/iujab/azurlane-images/main/paintings/waerpalaisuo_3_n_rw.webp"
+        },
+        "info": {
+          "cost": 1260,
+          "obtainedFrom": "Limited (Event)",
+          "live2dModel": true,
           "enClient": "Yes"
         }
       }
